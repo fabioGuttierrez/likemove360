@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://likemove360.com.br/sitemap.xml
